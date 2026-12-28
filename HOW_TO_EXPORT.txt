@@ -1,0 +1,17 @@
+HOW TO EXPORT THE GAME FOR IPHONE (MacBook)
+
+You need: Unity 6000.3.10f1 with "iOS Build Support", internet, and about 15 GB free.
+To add iOS support: Unity Hub > Installs > gear icon next to 6000.3.10f1 > Add modules > iOS Build Support.
+You do not need Xcode or an Apple Developer account.
+
+1. Double-click the zip to unzip it. You get a folder named "escape". Move it to your home folder, not to Desktop, Documents or iCloud Drive.
+2. Unity Hub > Projects > Add > Add project from disk > choose the "escape" folder.
+3. Open it with version 6000.3.10f1. The first opening is slow. If Unity offers to upgrade the project, say no.
+4. In the menu bar at the top of the screen, click Sakura > Export for iPhone, then OK. Unity switches the project to iOS.
+5. When the loading bars are gone, click Sakura > Export for iPhone again. This does the export.
+6. When it says "Done", Finder shows a folder named "yukinoyoru-xcode", next to "escape".
+7. Right-click the "yukinoyoru-xcode" folder > Compress. Send the .zip back by AirDrop, Google Drive or USB stick.
+
+Please do not change any settings.
+If Unity asks to install CocoaPods, choose No or Cancel.
+If there is no "Sakura" menu, or red errors appear, send a photo of the Console window (Window > General > Console).
