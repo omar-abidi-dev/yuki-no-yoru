@@ -1,15 +1,24 @@
-# 雪の夜のコンビニ (The Convenience Store on a Snowy Night)
+# The Convenience Store on a Snowy Night (雪の夜のコンビニ)
 
-A Japanese story-driven escape game for iPhone and iPad, made with Unity 6 and C#.
+![The Convenience Store on a Snowy Night: a Japanese escape game for iPhone and iPad, with eight stories and a new puzzle every day](docs/banner.jpg)
+
+A story-driven escape game for iPhone and iPad, made with Unity 6 and C#.
 You explore a small snowbound town, search its rooms for clues, and solve puzzles to open each door.
 
-**Status:** in preparation for the App Store.
+**Status:** version 1.0.0 was submitted to the App Store in December 2026 and is waiting for review.
+**Language:** the game is in Japanese. The captions below are in English to show what each part does.
 
 <p>
-<img src="docs/1_store.jpg" width="24%" alt="Inside the convenience store">
-<img src="docs/2_town.jpg" width="24%" alt="The snowy town, which is the home screen">
-<img src="docs/4_rooms.jpg" width="24%" alt="Four of the story rooms">
-<img src="docs/5_weekly.jpg" width="24%" alt="The weekly workshop room">
+<img src="docs/01_store.jpg" width="24%" alt="Locked in on the store's last night: inside the convenience store">
+<img src="docs/02_town.jpg" width="24%" alt="One small town, eight stories: the snowy town that serves as the home screen">
+<img src="docs/03_rooms.jpg" width="24%" alt="Every room is a new world: a sleeper train, a cafe, an inn and a summer festival">
+<img src="docs/04_clues.jpg" width="24%" alt="Find the clues, solve the puzzle: a close-up of the drinks fridge">
+</p>
+<p>
+<img src="docs/05_daily.jpg" width="24%" alt="A new puzzle every day: put the goods in the order the clues describe">
+<img src="docs/06_weekly.jpg" width="24%" alt="A room that changes every Monday: the weekly workshop">
+<img src="docs/07_story.jpg" width="24%" alt="Warm stories, a little bittersweet: the planetarium">
+<img src="docs/08_hint.jpg" width="24%" alt="Three levels of hints, so nobody gets stuck: the hint window">
 </p>
 
 ## Features
